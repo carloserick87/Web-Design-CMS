@@ -1,1 +1,11 @@
+# Ssystem
 .DS_Store
+# Document
+GGCC-ACT2.docx
+
+**/wp-config.php
+**/wp-content/uploads/
+**/wp-content/upgrade/
+**/wp-content/plugins/*
+!**/wp-content/plugins/mi-plugin/
+**/wp-content/cache/
